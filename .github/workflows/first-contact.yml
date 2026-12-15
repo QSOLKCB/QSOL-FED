@@ -1,0 +1,17 @@
+name: First Contact client
+on:
+  pull_request:
+    paths: ['first_contact/**', '.github/workflows/first-contact.yml']
+  push:
+    branches: [main]
+    paths: ['first_contact/**', '.github/workflows/first-contact.yml']
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - run: python3 -B -m unittest first_contact.test_client -v

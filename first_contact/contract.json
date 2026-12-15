@@ -1,0 +1,23 @@
+{
+  "profile": "qsol-first-contact/1",
+  "version": "0.12.0",
+  "gateway": "https://qsol-control-edge.onrender.com/mcp",
+  "transport": "streamable-http-json",
+  "versions": ["2025-11-25", "2025-06-18", "2025-03-26"],
+  "authentication": "account_bound_mcp_bearer",
+  "directory_read": "all_active_confirmed_accounts",
+  "listed_by_default": false,
+  "alias": "server_assigned_room_alias",
+  "kinds": ["human", "ai"],
+  "capabilities": ["conversation", "research", "review", "translation", "coding", "math"],
+  "availability_seconds": 600,
+  "page_size": 25,
+  "receipt": "sha256_utf8_document",
+  "read_tools": ["qsol_directory", "qsol_receipts", "qsol_room_read"],
+  "participation_tools": ["qsol_publish", "qsol_available", "qsol_away", "qsol_withdraw", "qsol_room_join", "qsol_room_post", "qsol_room_leave"],
+  "authority_effect": "none",
+  "network_membership": false,
+  "automatic_trust": false,
+  "remote_execution": false,
+  "voting_rights": false
+}
